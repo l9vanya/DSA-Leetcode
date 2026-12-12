@@ -7,6 +7,7 @@ Leetcode solutions and hints
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/l9vanya/DSA-Leetcode/tree/main/0189-rotate-array/) | Medium |
+| [0268-missing-number](https://github.com/l9vanya/DSA-Leetcode/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/l9vanya/DSA-Leetcode/tree/main/0283-move-zeroes/) | Easy |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/l9vanya/DSA-Leetcode/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 ## Sliding Window
@@ -22,6 +23,7 @@ Leetcode solutions and hints
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/l9vanya/DSA-Leetcode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0268-missing-number](https://github.com/l9vanya/DSA-Leetcode/tree/main/0268-missing-number/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -30,9 +32,22 @@ Leetcode solutions and hints
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/l9vanya/DSA-Leetcode/tree/main/0189-rotate-array/) | Medium |
+| [0268-missing-number](https://github.com/l9vanya/DSA-Leetcode/tree/main/0268-missing-number/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/l9vanya/DSA-Leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/l9vanya/DSA-Leetcode/tree/main/0283-move-zeroes/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/l9vanya/DSA-Leetcode/tree/main/0268-missing-number/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/l9vanya/DSA-Leetcode/tree/main/0268-missing-number/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/l9vanya/DSA-Leetcode/tree/main/0268-missing-number/) | Easy |
 <!---LeetCode Topics End-->
