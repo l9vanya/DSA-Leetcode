@@ -6,6 +6,7 @@ Leetcode solutions and hints
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/l9vanya/DSA-Leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0189-rotate-array](https://github.com/l9vanya/DSA-Leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/l9vanya/DSA-Leetcode/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/l9vanya/DSA-Leetcode/tree/main/0283-move-zeroes/) | Easy |
@@ -51,4 +52,12 @@ Leetcode solutions and hints
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/l9vanya/DSA-Leetcode/tree/main/0268-missing-number/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0053-maximum-subarray](https://github.com/l9vanya/DSA-Leetcode/tree/main/0053-maximum-subarray/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0053-maximum-subarray](https://github.com/l9vanya/DSA-Leetcode/tree/main/0053-maximum-subarray/) | Medium |
 <!---LeetCode Topics End-->
