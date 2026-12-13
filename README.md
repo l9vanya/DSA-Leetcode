@@ -9,6 +9,7 @@ Leetcode solutions and hints
 | [0189-rotate-array](https://github.com/l9vanya/DSA-Leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/l9vanya/DSA-Leetcode/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/l9vanya/DSA-Leetcode/tree/main/0283-move-zeroes/) | Easy |
+| [0485-max-consecutive-ones](https://github.com/l9vanya/DSA-Leetcode/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/l9vanya/DSA-Leetcode/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
