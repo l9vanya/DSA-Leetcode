@@ -6,6 +6,7 @@ Leetcode solutions and hints
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/l9vanya/DSA-Leetcode/tree/main/0001-two-sum/) | Easy |
 | [0053-maximum-subarray](https://github.com/l9vanya/DSA-Leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0189-rotate-array](https://github.com/l9vanya/DSA-Leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/l9vanya/DSA-Leetcode/tree/main/0268-missing-number/) | Easy |
@@ -24,6 +25,7 @@ Leetcode solutions and hints
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/l9vanya/DSA-Leetcode/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/l9vanya/DSA-Leetcode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0268-missing-number](https://github.com/l9vanya/DSA-Leetcode/tree/main/0268-missing-number/) | Easy |
 ## String
