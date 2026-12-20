@@ -7,6 +7,7 @@ Leetcode solutions and hints
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/l9vanya/DSA-Leetcode/tree/main/0001-two-sum/) | Easy |
+| [0048-rotate-image](https://github.com/l9vanya/DSA-Leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/l9vanya/DSA-Leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/l9vanya/DSA-Leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/l9vanya/DSA-Leetcode/tree/main/0128-longest-consecutive-sequence/) | Medium |
@@ -40,6 +41,7 @@ Leetcode solutions and hints
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0048-rotate-image](https://github.com/l9vanya/DSA-Leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0189-rotate-array](https://github.com/l9vanya/DSA-Leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/l9vanya/DSA-Leetcode/tree/main/0268-missing-number/) | Easy |
 ## Two Pointers
@@ -79,5 +81,6 @@ Leetcode solutions and hints
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0048-rotate-image](https://github.com/l9vanya/DSA-Leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/l9vanya/DSA-Leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 <!---LeetCode Topics End-->
