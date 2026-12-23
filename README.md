@@ -86,4 +86,8 @@ Leetcode solutions and hints
 | [0048-rotate-image](https://github.com/l9vanya/DSA-Leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/l9vanya/DSA-Leetcode/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/l9vanya/DSA-Leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/l9vanya/DSA-Leetcode/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
 <!---LeetCode Topics End-->
